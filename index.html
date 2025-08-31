@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/formulario.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <img src="img/Logo.png" alt="Logo" class="logo">
+        <h2>Formulrio de Agendamiento de Citas</h2>
+
+        <form action="" method="get" class="form-container" id="agendaForm">
+            <div class="form-group">
+                <label for="nombre">Nombre del Cliente</label>
+                <input type="text" id="nombre" placeholder="Ingrese el nombre " required minlength="3" maxlength="25">
+            </div>
+
+            <div class="form-group">
+                <label for="telefono">Telefono</label>
+                <input type="tel" id="telefono" placeholder="Ingrese el numero de Telefono" required="{7,10}">
+            </div>
+
+            <div class="form-group">
+                <label for="fecha">Fecha de la Cita</label>
+                <input type="date" id="fecha" required>
+            </div>
+
+            <div class="form-group">
+                <label for="hora">Hora de la Cita</label>
+                <input type="time" id="hora" required>
+            </div>
+
+            <div class="form-group">
+                <label for="servicio">Servicio</label>
+                <select id="servicio">
+                <option value="">Seleccione un servicio</option>
+                <option value="corte">Corte de cabello</option>
+                <option value="manicure">Manicure</option>
+                <option value="pedicure">Pedicure</option>
+                <option value="peinado">Peinado</option>
+                <option value="tinte">Tinte</option>
+                </select>
+            </div>
+
+             <div class="button-container">
+                <button id="btnAgregar" type="submit">Agendar Cita</button>
+            </div>
+        </form>
+    </div>
+
+<script src="js/formulario.js"></script>    
+</body>
+</html>
